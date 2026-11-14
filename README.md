@@ -1,7 +1,6 @@
 ## 👋 Hello! Welcome to my Portfolio 
 
-![GOPAL DHANOKAR](https://github.com/user-attachments/assets/da1213c5-7b46-4d79-8afe-65f3c4a3f7ff)
-
+<img width="1764" height="589" alt="Screenshot 2026-11-14 102458" src="https://github.com/user-attachments/assets/40d9bf69-66d6-4b50-80ff-6836fce555d2" />
 
 ## 📌About Me
 I am an 𝐄𝐦𝐛𝐞𝐝𝐝𝐞𝐝 𝐒𝐨𝐟𝐭𝐰𝐚𝐫𝐞 𝐄𝐧𝐠𝐢𝐧𝐞𝐞𝐫 with experience in 𝐚𝐮𝐭𝐨𝐦𝐨𝐭𝐢𝐯𝐞 𝐞𝐦𝐛𝐞𝐝𝐝𝐞𝐝 𝐬𝐲𝐬𝐭𝐞𝐦𝐬, 𝐬𝐨𝐟𝐭𝐰𝐚𝐫𝐞 𝐢𝐧𝐭𝐞𝐠𝐫𝐚𝐭𝐢𝐨𝐧, 𝐝𝐢𝐬𝐩𝐥𝐚𝐲 𝐛𝐫𝐢𝐧𝐠-𝐮𝐩, 𝐄𝐂𝐔 𝐯𝐚𝐥𝐢𝐝𝐚𝐭𝐢𝐨𝐧, 𝐚𝐧𝐝 𝐋𝐢𝐧𝐮𝐱-𝐛𝐚𝐬𝐞𝐝 𝐩𝐥𝐚𝐭𝐟𝐨𝐫𝐦𝐬.
