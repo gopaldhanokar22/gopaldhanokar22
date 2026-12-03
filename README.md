@@ -28,9 +28,9 @@ ________________________________________________________________________________
 - **Soft Skills:** Teamwork, Project Management, Problem Solving, Communication 
 
 
- ## __Certificate and Achievements:__
+ ##Certificate and Achievements:__
  
-    - [Vector India: Advanced Embedded System](https://drive.google.com/file/d/12rHaTP2IedHyC_hNmRUVVXcacqmlfmXl/view?usp=drive_link)
+   - [Vector India: Advanced Embedded System](https://drive.google.com/file/d/12rHaTP2IedHyC_hNmRUVVXcacqmlfmXl/view?usp=drive_link)
     - [Udemy: RTOS](https://drive.google.com/file/d/1zlR5MSRZea0EuPZee5xqHtpIb7OSSaie/view?usp=drive_link)
     - [Udemy: Communication Protocols](https://drive.google.com/file/d/1MEMI38HgReSyb4oGnpRmJlO2dfiIt-GU/view?usp=drive_link)
     - [Udemy: LTspice](https://drive.google.com/file/d/1Op3U3uBQQi4Gro01XWvkTclNZAnLT3uP/view?usp=drive_link)
@@ -62,7 +62,7 @@ ________________________________________________________________________________
     - [Electronics For You: PCB Design](https://drive.google.com/file/d/1DvGNWtzgyVJ3BLsJAtiI9qq3QNC9e0Vo/view?usp=drive_link)
     - [Symphonix IT: Internet Of Things](https://drive.google.com/file/d/1sESs4MaOsehZaji2ms_YAX_w3aqPGemH/view?usp=drive_link) 
 
- - __Paper Publish:__
+##Paper Publish:
     - [All in One Robot for Military Purpose](https://drive.google.com/file/d/1UNjkvXZOZq8t7Jjq26OxpGRPvwxQORfz/view?usp=drive_link)
     - [RFID Based student attendance using arduino nano and SIM 800L module with SMS notification system](https://drive.google.com/file/d/1uj51_ZdZBXsF87CnbzJoDPIG1fPM1vng/view?usp=drive_link)
     - [Delivery purpose Robot using Differnet types of methods](https://drive.google.com/file/d/1jEQ-9d2gHGGB3IEod8a8psya6rSvYxA2/view?usp=drive_link)
